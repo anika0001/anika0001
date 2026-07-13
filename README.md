@@ -67,18 +67,6 @@ A responsive frontend website built using HTML, CSS, and JavaScript with a focus
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anika0001&show_icons=true&theme=github_dark" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anika0001&layout=compact&theme=github_dark" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=anika0001&theme=github-dark"/>
-</p>
-
----
 
 ## 📚 Currently Learning
 
